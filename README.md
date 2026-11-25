@@ -10,9 +10,9 @@ uv run clean_dota_edem.py
 
 The script automatically:
 
-* Locates Steam and Dota 2;
-* Finds the `replays` directory;
-* Deletes all `.edem` files;
-* Reports how many files were deleted and how much disk space was freed.
+- Locates Steam and Dota 2.
+- Finds the replay directories.
+- Deletes all `.edem` files.
+- Reports how many files were deleted and how much disk space was freed.
 
 Regular `.dem` replay files are preserved.
